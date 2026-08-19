@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   <img width="180"  alt="logo" src="https://user-images.githubusercontent.com/7939566/35442502-6ff6b7b8-02e2-11e8-8bb7-02156389054a.png">
   <br>Nice Mail
@@ -64,6 +66,7 @@ $ nice-mail start -p <端口号>
 
 - 打开浏览器（建议使用 Chrome 以获得最佳体验）
 - 访问 http://127.0.0.1:7500 （如果是自定义端口，需替换端口号）
+- 如果是第一次使用，请先完成发件人配置
 - 尽情享受吧！
 
 ## 自定义主题
